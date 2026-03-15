@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="5]+rx#OVzL-^z9D6Q,Sl">mySprite</variable><variable type="KIND_SpriteKind" id="pL2hS74$lT#.mLLUx,V5">Player</variable><variable type="KIND_SpriteKind" id="`{]@loIwIqa=tlZj#Hq$">Projectile</variable><variable type="KIND_SpriteKind" id="@aX-j*_FJ|F,VfkDyc}0">Food</variable><variable type="KIND_SpriteKind" id="w4C46q}EW/[IGr,+~]r4">Enemy</variable></variables><block type="pxt-on-start" id="~mTs4Tut%Malh[-hb,jX" x="14" y="49"><statement name="HANDLER"><block type="set_current_tilemap" id="e8p^Y,X7{,J4==FGW524"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="{+zNOAFSJ-5d/+hIDmcl"><field name="tilemap">tilemap`level2`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level2"}}</data></shadow></value><next><block type="variables_set" id="b6|tR|y^:1/ml(k5Xhd@"><field name="VAR" id="5]+rx#OVzL-^z9D6Q,Sl">mySprite</field><value name="VALUE"><shadow type="math_number" id="i`nGS3D={y.~myyF2Hr#"><field name="NUM">0</field></shadow><block type="spritescreate" id="QRx4{fcYiMn=p?a,EH-5"><value name="img"><shadow type="screen_image_picker" id="U~cFwus$^)+aH^H9Fb_3"><field name="img">img`
+. . . . f f f f . . . . . 
+. . f f f f f f f f . . . 
+. f f f f f f c f f f . . 
+f f f f f f c c f f f c . 
+f f f c f f f f f f f c . 
+c c c f f f e e f f c c . 
+f f f f f e e f f c c f . 
+f f f b f e e f b f f f . 
+. f 4 1 f 4 4 f 1 4 f . . 
+. f e 4 4 4 4 4 4 e f . . 
+. f f f e e e e f f f . . 
+f e f b 7 7 7 7 b f e f . 
+e 4 f 7 7 7 7 7 7 f 4 e . 
+e e f 6 6 6 6 6 6 f e e . 
+. . . f f f f f f . . . . 
+. . . f f . . f f . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="k!NW/1f3777$!ms#2_WL"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="mapplaceontile" id="/wl$5s,p(4d|c=Uq~s/A"><value name="sprite"><block type="variables_get" id="IT,vw3:?3wVx7jRpW[Rf"><field name="VAR" id="5]+rx#OVzL-^z9D6Q,Sl">mySprite</field></block></value><value name="loc"><shadow type="mapgettile" id="I,XCNonJ6Q55;~WI#h45"><value name="col"><shadow type="math_number" id="c=JefJY)KxJLiXM#ZL_E"><field name="NUM">5</field></shadow></value><value name="row"><shadow type="math_number" id="z$-Ki)$xpkSjW22XuW/@"><field name="NUM">0</field></shadow></value></shadow></value></block></next></block></next></block></statement></block></xml>
